@@ -1,6 +1,6 @@
 # Run automatically on boot
 
-Gotator is not a daemon (or a service if you prefer that term).  It's just a console app.  I run it in screen and on information I set that to happen on reboot with a cronjob like so...
+Gotator is not a daemon (or a service if you prefer that term).  It's just a console app.  I run it in screen and on information radiators I set that to happen on reboot with a cronjob like so...
 
 @reboot screen -d -m ./gotator
 
