@@ -8,3 +8,4 @@ Jotting down someday/maybe ideas:
 * Add rendering of short text messages.  For instance, send it "Hello world" and have Gotator create a nicely styled web page that is self-hosted.
 * Create a dedicated client instead of using Firefox (e.g. an electron app)
 * Mechanism to give n observer a hint on when content will rotate next. Browser plugin?  CSS overlay hack?
+* Can gotator watchgauard firefox?  Does it need too?  Something to think about.
