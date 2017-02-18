@@ -9,3 +9,4 @@ Jotting down someday/maybe ideas:
 * Create a dedicated client instead of using Firefox (e.g. an electron app)
 * Mechanism to give n observer a hint on when content will rotate next. Browser plugin?  CSS overlay hack?
 * Can gotator watchgauard firefox?  Does it need too?  Something to think about.
+* Implement https://w3c.github.io/webdriver/webdriver-spec.html#protocol as a (the?) mechanism for gotator to control a browser.
